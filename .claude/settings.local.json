@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Olamiposi/projects//**)",
+      "Read(//c/Users/Olamiposi/projects/**)",
+      "Bash(npx shadcn@latest:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}
